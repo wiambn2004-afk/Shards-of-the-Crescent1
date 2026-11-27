@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#080d1c"><title>Shards of the Crescent</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene"></div>
+<div id="intro" class="overlay"><div class="intro-copy"><div class="eyebrow">A TALE WRITTEN IN MOONLIGHT</div><div class="crescent">☾</div><h1>SHARDS OF THE CRESCENT</h1><p>عشرون عالماً. هلال واحد. مصير أخير.</p><button id="begin">ابدئي الرحلة</button></div></div>
+<div id="hud" class="hud hidden"><div class="hud-top"><div><small id="chapter">الفصل الأول</small><strong id="level">البوابة 01 / 20</strong></div><button id="sound">♫</button></div><div class="objective" id="objective">استكشفي الغابة وابحثي عن البوابة القديمة.</div><div class="hint-chip">حرّكي العصا للمشي • اقفزي وتفاعلي مع العالم</div></div>
+<div id="crosshair" class="hidden">✦</div>
+<div id="controls" class="controls hidden"><div id="joystick" class="joystick"><div id="knob" class="knob"></div></div><div class="actions"><button id="jump">↑<small>قفز</small></button><button id="interact">E<small>تفاعل</small></button><button id="puzzleBtn">✧<small>لغز</small></button></div></div>
+<div id="menu" class="modal hidden"><div class="modal-card"><div class="eyebrow">THE FIRST REALM</div><h2>غابة الأسرار</h2><p>تتبعي الأضواء بين الأشجار. ابحثي عن المفتاح وافتحي البوابة.</p><button id="resume">متابعة الاستكشاف</button></div></div>
+<div id="puzzle" class="modal hidden"><div class="modal-card"><div class="eyebrow">RIDDLE OF THE GATE</div><h2 id="puzzleTitle">لغز البوابة</h2><p id="question"></p><input id="answer" placeholder="اكتبي الإجابة هنا"><p id="feedback"></p><button id="check">تحققي من الإجابة</button><button class="secondary" id="closePuzzle">عودة إلى الغابة</button></div></div>
+<div id="toast" class="toast hidden"></div>
+<script type="module" src="game.bundle.js"></script>
+</body></html>
